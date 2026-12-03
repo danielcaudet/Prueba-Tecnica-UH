@@ -46,7 +46,6 @@ comparación temporal en python y SQL para responder a las preguntas de la prueb
 
 - `data/`: conjuntos de datos utilizados en el análisis.
 - `notebooks/`: cuadernos con el código, resultados y conclusiones.
-- `docs/`: enunciado y documentación de la prueba técnica.
 - `requirements.txt`: dependencias del proyecto.
 
 ## Cómo ejecutar el proyecto
